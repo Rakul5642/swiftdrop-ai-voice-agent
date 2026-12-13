@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "escalationReason":  { "type": "string", "description": "Why the customer needs a human" },
+    "escalationSummary": { "type": "string", "description": "Short summary of the conversation so far" },
+    "customerIntent":    { "type": "string", "description": "What the customer is trying to do" },
+    "sentiment":         { "type": "string", "enum": ["Positive", "Neutral", "Frustrated"] }
+  },
+  "required": ["escalationReason", "escalationSummary", "customerIntent", "sentiment"]
+}
